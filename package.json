@@ -1,0 +1,26 @@
+{
+  "name": "js-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "json-server -p 3000 ./data/db.json --watch",
+    "dev": "postcss ./src/styles/index.css -o ./src/final.css --watch",
+    "build": "postcss ./src/styles/index.css -o ./src/final.css",
+    "start": "concurrently \"npm run server\" \"npm run build\""
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "json-server": "^0.17.4",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prettier": "^3.7.4",
+    "prettier-plugin-tailwindcss": "^0.7.2"
+  }
+}
